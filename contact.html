@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Uma Hospital</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-grid-luxury {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+        }
+        .contact-info-luxury h3 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .contact-method i {
+            font-size: 2rem;
+            color: var(--color-gold);
+            margin-top: 5px;
+        }
+        .contact-method h4 {
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            color: var(--color-navy);
+        }
+        .contact-method p {
+            margin: 0;
+            color: var(--color-text-muted);
+        }
+        .form-luxury-wrapper {
+            background: var(--color-white);
+            padding: 60px;
+            box-shadow: var(--shadow-premium);
+        }
+        @media (max-width: 1024px) {
+            .contact-grid-luxury { grid-template-columns: 1fr; }
+            .form-luxury-wrapper { padding: 40px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header-nav">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Uma<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">The Practice</a></li>
+                <li><a href="gynecology.html">Gynecology</a></li>
+                <li><a href="dental.html">Dental Care</a></li>
+                <li><a href="reviews.html">Experiences</a></li>
+                <li><a href="gallery.html">Facilities</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="page-header-luxury">
+        <div class="container">
+            <span class="subtitle fade-up">Get in Touch</span>
+            <h1 class="fade-up">Book a <i>Consultation</i></h1>
+            <p class="fade-up" style="max-width: 600px; margin: 0 auto; color: var(--color-navy);">We are here to answer your questions and provide the elite care you deserve.</p>
+        </div>
+    </div>
+
+    <section class="section" style="padding-top: 40px;">
+        <div class="container contact-grid-luxury">
+            <div class="contact-info-luxury fade-up">
+                <h3>Contact Details</h3>
+                
+                <div class="contact-method">
+                    <i class="ph-light ph-map-pin"></i>
+                    <div>
+                        <h4>The Clinic</h4>
+                        <p>123 Healthcare Avenue,<br>Medical District, City 400001</p>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <i class="ph-light ph-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+91 98765 43210<br>+91 98765 43211</p>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <i class="ph-light ph-envelope-simple"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>care@umahospital.com<br>info@umahospital.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <i class="ph-light ph-clock"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sunday: Emergency Only</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-luxury-wrapper fade-up">
+                <h3 style="font-size: 2.5rem; margin-bottom: 40px;">Request an Appointment</h3>
+                <form action="#" method="POST" class="form-luxury" onsubmit="event.preventDefault(); alert('Thank you. Your request has been received.');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="Jane Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="+91 00000 00000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Required</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="Gynecology">Gynecology</option>
+                            <option value="Maternity">Maternity</option>
+                            <option value="Dental">Dental Care</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Notes</label>
+                        <textarea id="message" rows="3" placeholder="Briefly describe your concern..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="height: 500px; width: 100%; filter: grayscale(100%) opacity(0.8);">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119066.41730219502!2d72.73989476274483!3d21.159462705001402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sSurat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">Uma<span>.</span></div>
+                    <p style="color: rgba(255,255,255,0.5); font-size: 0.95rem;">Excellence in Gynecological, Maternity, and Dental Care. Elevating the standard of patient health.</p>
+                    <div class="social-luxury">
+                        <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>The Practice</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Facilities</a></li>
+                        <li><a href="reviews.html">Patient Stories</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Specialties</h4>
+                    <ul>
+                        <li><a href="gynecology.html">Gynecology</a></li>
+                        <li><a href="gynecology.html">Maternity</a></li>
+                        <li><a href="dental.html">Dental Implants</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul style="color: rgba(255,255,255,0.6); font-size: 0.95rem;">
+                        <li style="margin-bottom: 20px;">123 Healthcare Avenue,<br>Medical District, City 400001</li>
+                        <li><a href="tel:+919876543210" style="color: var(--color-gold);">+91 98765 43210</a></li>
+                        <li><a href="mailto:care@umahospital.com">care@umahospital.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Uma Hospital. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
